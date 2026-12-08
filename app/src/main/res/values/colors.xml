@@ -1,0 +1,10 @@
+<resources>
+    <color name="noir_bg">#101114</color>
+    <color name="noir_surface">#191B20</color>
+    <color name="noir_card">#22252B</color>
+    <color name="noir_gold">#D6B879</color>
+    <color name="noir_beige">#E9DFC8</color>
+    <color name="noir_text">#F5F3EF</color>
+    <color name="noir_muted">#A1A3AA</color>
+    <color name="noir_line">#34363D</color>
+</resources>

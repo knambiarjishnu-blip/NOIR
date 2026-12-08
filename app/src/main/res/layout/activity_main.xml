@@ -1,0 +1,24 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/noir_bg">
+
+    <FrameLayout
+        android:id="@+id/contentFrame"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/noir_surface"
+        android:elevation="12dp"
+        app:labelVisibilityMode="labeled"
+        app:itemIconTint="@color/noir_gold"
+        app:itemTextColor="@color/noir_text"
+        xmlns:app="http://schemas.android.com/apk/res-auto"/>
+</LinearLayout>
